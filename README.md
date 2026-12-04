@@ -20,10 +20,20 @@ To create Hospital Management System software that will meet the needs of the ap
 
 
 # Sequence diagram:
+<img width="453" height="492" alt="Screenshot 2026-12-04 094023" src="https://github.com/user-attachments/assets/1b422aef-dcca-4deb-b05b-53c75622330b" />
+
+
 
 # Communication diagram:
 <img width="495" height="426" alt="Screenshot 2026-12-04 091629" src="https://github.com/user-attachments/assets/034b57f6-0be0-467f-ac54-8f99c3f363ee" />
 
 
 # Activity Diagram
+
+<img width="378" height="610" alt="Screenshot 2026-12-04 094049" src="https://github.com/user-attachments/assets/2f7fc014-85ec-4409-bf62-77d45cfc9428" />
+
+
+# RESULT:
+Thus the Hospital management system project was executed and the output was verified.
+
 
