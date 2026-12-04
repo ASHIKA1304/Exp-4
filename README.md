@@ -18,6 +18,7 @@ To create Hospital Management System software that will meet the needs of the ap
 
 # Package diagram:
 
+<img width="500" height="452" alt="Screenshot 2026-12-04 094506" src="https://github.com/user-attachments/assets/798484fe-5fcc-4e1a-813f-889ebfa44e0f" />
 
 # Sequence diagram:
 <img width="453" height="492" alt="Screenshot 2026-12-04 094023" src="https://github.com/user-attachments/assets/1b422aef-dcca-4deb-b05b-53c75622330b" />
